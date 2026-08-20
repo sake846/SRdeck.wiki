@@ -23,8 +23,8 @@ SRdeckは、Windows x64向けのSDR受信・解析ホストです。SDRplayま�
 
 GitHub Releasesでは次の2種類を配布します。
 
-- SRdeck-<version>-win-x64-host-only.zip: ホストのみ
-- SRdeck-<version>-win-x64-with-plugins.zip: ホストと公開対象プラグイン
+- `SRdeck-<version>-win-x64-host-only.zip`: ホストのみ
+- `SRdeck-<version>-win-x64-with-plugins.zip`: ホストと公開対象プラグイン
 
 どちらもWindows x64向けのフレームワーク依存パッケージです。.NET 10 Desktop Runtime (x64)が必要です。
 
