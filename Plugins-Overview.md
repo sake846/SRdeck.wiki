@@ -73,3 +73,8 @@ IQプリトリガーキャプチャはACARS、ADS-B、Analog、FT8、HFDL、VDL 
 - RATEは必要帯域が収まる最小値から始める
 - ゲインを上げすぎず、オーバーレイ全体が帯域内にあることを確認する
 - 結果が出ないときは`診断`を入力から順に読む
+
+---
+- **関連ガイド:** [プラグイン管理](Plugin-Management) / [音声出力とIQキャプチャ](Audio-and-Recording)
+- **個別プラグイン:** [ACARS](Plugins-Acars) | [ADS-B](Plugins-AdsB) | [AIS](Plugins-Ais) | [Analog](Plugins-Analog) | [FT8](Plugins-Ft8) | [HFDL](Plugins-Hfdl) | [VDL2](Plugins-Vdl) | [Wi-SUN](Plugins-WiSun)
+
