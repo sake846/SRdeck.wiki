@@ -1,6 +1,6 @@
 # 公式プラグイン一覧
 
-公開版の`with-plugins`パッケージには、次の8プラグインが含まれます。リリースごとの正確な同梱物はZIP内の`PACKAGE-MANIFEST.json`を確認してください。
+公開版の`with-plugins`パッケージには、次の9プラグインが含まれます。リリースごとの正確な同梱物はZIP内の`PACKAGE-MANIFEST.json`を確認してください。
 
 ## 一覧
 
@@ -10,6 +10,7 @@
 | `adsb` | ADS-B | 1090 MHz Mode S DF17／DF18 | ICAO、Callsign、高度、速度、CPR位置 | [ADS-B](Plugins-AdsB) |
 | `ais` | AIS | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
 | `analog` | アナログ復調 | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
+| `maritime-vhf` | 国際VHF | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
 | `ft8` | FT8 | FT8、FT4、JT65A | Callsign、Locator、SNR、メッセージ | [FT8／FT4／JT65A](Plugins-Ft8) |
 | `hfdl` | HFDL | HF Data Link、BPSK／QPSK／8PSK | SPDU／LPDU、Flight ID、位置、Payload | [HFDL](Plugins-Hfdl) |
 | `vdl` | VDL Mode 2 | 136.725～136.975 MHz、D8PSK | AVLC、ACARS上位層、Callsign、位置 | [VDL Mode 2](Plugins-Vdl) |
@@ -32,7 +33,7 @@
 
 ### 船舶を観測したい
 
-[AIS](Plugins-Ais)はAIS 1とAIS 2を同時に監視し、船舶／局を一覧と地図へ集約します。VHF海上帯に適したアンテナと見通しが重要です。
+[国際VHF](Plugins-Maritime-VHF)は音声を受信しながらDSC CH 70を監視し、有効な呼出の作業CHへ自動追尾します。[AIS](Plugins-Ais)はAIS 1とAIS 2を同時に監視し、船舶／局を一覧と地図へ集約します。用途に応じて別々のプラグインを選んでください。VHF海上帯に適したアンテナと見通しが重要です。
 
 ### 弱信号通信を観測したい
 
@@ -76,5 +77,4 @@ IQプリトリガーキャプチャはACARS、ADS-B、Analog、FT8、HFDL、VDL 
 
 ---
 - **関連ガイド:** [プラグイン管理](Plugin-Management) / [音声出力とIQキャプチャ](Audio-and-Recording)
-- **個別プラグイン:** [ACARS](Plugins-Acars) | [ADS-B](Plugins-AdsB) | [AIS](Plugins-Ais) | [Analog](Plugins-Analog) | [FT8](Plugins-Ft8) | [HFDL](Plugins-Hfdl) | [VDL2](Plugins-Vdl) | [Wi-SUN](Plugins-WiSun)
-
+- **個別プラグイン:** [ACARS](Plugins-Acars) | [ADS-B](Plugins-AdsB) | [AIS](Plugins-Ais) | [国際VHF](Plugins-Maritime-VHF) | [Analog](Plugins-Analog) | [FT8](Plugins-Ft8) | [HFDL](Plugins-Hfdl) | [VDL2](Plugins-Vdl) | [Wi-SUN](Plugins-WiSun)

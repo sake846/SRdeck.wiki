@@ -22,6 +22,7 @@
 - [ACARS](Plugins-Acars)
 - [ADS-B](Plugins-AdsB)
 - [AIS](Plugins-Ais)
+- [国際VHF／DSC](Plugins-Maritime-VHF)
 - [アナログ復調](Plugins-Analog)
 - [FT8／FT4／JT65A](Plugins-Ft8)
 - [HFDL](Plugins-Hfdl)
