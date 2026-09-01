@@ -59,7 +59,7 @@ Bluetooth機器の切断や既定出力の変更後は、受信を停止して�
 | ADS-B | 直前3秒 | IQ WAV + 診断JSON |
 | Analog | 直前3秒 | IQ WAV + 診断JSON |
 | FT8 | 直前20秒 | IQ WAV + 診断JSON |
-| HFDL | 直前3秒 | IQ WAV + 診断JSON |
+| HFDL | 直前20秒 | IQ WAV + 診断JSON |
 | VDL Mode 2 | 直前3秒 | Raw IQ WAV + チャネルIQ WAV + 診断JSON |
 
 AISとWi-SUNの現行設定画面には、このプリトリガーIQ保存ボタンはありません。
