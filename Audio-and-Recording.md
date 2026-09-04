@@ -28,6 +28,7 @@ Windows既定の出力デバイス
 | Analog | AM／FM／SSBの復調音声 | ミュート、スケルチ、AFC、FMステレオ |
 | ACARS | 選択チャネルの信号モニター | 音声出力、スケルチ、受信ブザー |
 | AIS | 2チャネル信号のモニター | 音声出力、スケルチ、しきい値 |
+| CW Skimmer | 選択信号の800 Hzモニター | 音声出力、音量 |
 | FT8 | 選択した弱信号帯域のUSBモニター | 音声出力、200～3000 Hz帯域 |
 | HFDL | 選択した地上局チャネルのUSBモニター | 音声出力、USB +1.440 kHz |
 | HF-FAX | USB向け1900 Hzサブキャリアのモニター | 音声出力、音量 |
@@ -58,11 +59,12 @@ Bluetooth機器の切断や既定出力の変更後は、受信を停止して�
 | ACARS | 直前3秒 | IQ WAV + 診断JSON |
 | ADS-B | 直前3秒 | IQ WAV + 診断JSON |
 | Analog | 直前3秒 | IQ WAV + 診断JSON |
+| CW Skimmer | 直前10秒 | チャネルIQ WAV + 診断JSON |
 | FT8 | 直前20秒 | IQ WAV + 診断JSON |
 | HFDL | 直前20秒 | IQ WAV + 診断JSON |
 | VDL Mode 2 | 直前3秒 | Raw IQ WAV + チャネルIQ WAV + 診断JSON |
 
-AISとWi-SUNの現行設定画面には、このプリトリガーIQ保存ボタンはありません。
+AIS、HF-FAX、Wi-SUNの現行設定画面には、このプリトリガーIQ保存ボタンはありません。
 
 ## 保存先とファイル
 
