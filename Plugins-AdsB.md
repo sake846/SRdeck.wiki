@@ -2,6 +2,10 @@
 
 プラグインIDは`adsb`です。1090 MHzのMode S Extended Squitterを受信し、DF17／DF18から機体識別、高度、速度、トラック、垂直速度、CPR位置を解析します。
 
+## 画面例
+
+![ADS-Bの受信機一覧と地図](Plugins-AdsB.png)
+
 ## 受信条件
 
 | 項目 | 内容 |

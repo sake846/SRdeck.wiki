@@ -2,6 +2,10 @@
 
 プラグインIDは`wisun`です。920 MHz帯などのIEEE 802.15.4g SUN FSK信号を復調し、PHY／MACフレーム、PAN、ノード、通信履歴を表示します。
 
+## 画面例
+
+![Wi-SUNの受信画面](Plugins-WiSun.png)
+
 ## 対応内容
 
 - 2-FSK復調

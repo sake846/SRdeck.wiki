@@ -2,6 +2,10 @@
 
 プラグインIDは`acars`です。VHF ACARSのAM-MSK信号を2400 bit/sで復調し、ARINC 618メッセージを解析します。機体登録、ラベル、ブロックID、本文、解釈結果、位置を履歴や地図へ集約します。
 
+## 画面例
+
+![ACARSの受信画面](Plugins-Acars.png)
+
 ## 受信経路
 
 ```text
