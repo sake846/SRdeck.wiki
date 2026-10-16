@@ -68,7 +68,6 @@ Bluetooth機器の切断や既定出力の変更後は、受信を停止して�
 | CW Skimmer | 直前10秒 | チャネルIQ WAV + 診断JSON |
 | FT8 | 直前20秒 | IQ WAV + 診断JSON |
 | HFDL | 直前20秒 | IQ WAV + 診断JSON |
-| ARIB STD-T61 | 直前3分 | チャネルIQ WAV + 診断JSON |
 | VDL Mode 2 | 直前3秒 | Raw IQ WAV + チャネルIQ WAV + 診断JSON |
 
 AIS、HF-FAX、Wi-SUNの現行設定画面には、このプリトリガーIQ保存ボタンはありません。

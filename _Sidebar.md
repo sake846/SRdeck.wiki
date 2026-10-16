@@ -37,10 +37,6 @@
 - [Meshtastic（ソースのみ）](Plugins-Meshtastic)
 - [ワンセグ（ソースのみ）](Plugins-OneSeg)
 
-## 開発・試験用のプラグイン
-
-- [防災同報 T86（受信解析・IQ録音）](Plugins-AribT86)
-
 ## 問題解決
 
 - [トラブルシューティング](Troubleshooting)
