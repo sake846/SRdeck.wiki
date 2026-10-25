@@ -1,6 +1,6 @@
 # 公式プラグイン一覧
 
-公開版の`with-plugins`パッケージには、次の11プラグインが含まれます。リリースごとの正確な同梱物はZIP内の`PACKAGE-MANIFEST.json`を確認してください。
+公開版の`with-plugins`パッケージには、次の13プラグインが含まれます。リリースごとの正確な同梱物はZIP内の`PACKAGE-MANIFEST.json`を確認してください。
 
 ## 一覧
 
@@ -10,6 +10,8 @@
 | `adsb` | ADS-B | 1090 MHz Mode S DF17／DF18 | ICAO、Callsign、高度、速度、CPR位置 | [ADS-B](Plugins-AdsB) |
 | `ais` | AIS | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
 | `analog` | アナログ復調 | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
+| `arib-t98` | ARIB STD-T98 | デジタル簡易無線、4FSK／π/4 QPSK | 制御情報、FEC、秘話解析、IQ録音、4FSK音声（AMBEドングル必須） | [T98](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md) |
+| `arib-t102` | ARIB STD-T102/B54 | 狭帯域業務無線・放送連絡、4FSK | 制御情報、呼出・GPS・状態・テキスト、IQ録音、音声（AMBEドングル必須） | [T102/B54](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
 | `cw` | CW Skimmer | 10／20／50 kHz帯域のCW | モールス復号、Callsign、SNR、注釈 | [CW Skimmer](Plugins-Cw) |
 | `maritime-vhf` | 国際VHF | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
 | `hffax` | HF-FAX | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
@@ -23,6 +25,18 @@
 ### まず音を確認したい
 
 [アナログ復調](Plugins-Analog)を使います。方式、帯域、周波数を直接選べるため、アンテナ、ゲイン、PPM、音声経路の初期確認にも向いています。
+
+### デジタル簡易無線を受信したい
+
+ARIB STD-T98は4FSKとπ/4 QPSKを受信します。4FSKの音声にはDVStickなどのAMBEドングルを接続し、
+プラグインのCOMポートとボーレートを設定してください。ドングルがない場合は音声を出力しません。
+PSKの音声は未対応です。[T98のガイド](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md)を参照してください。
+
+### 狭帯域業務無線・放送連絡を受信したい
+
+ARIB STD-T102/B54はT102第1編・第2編とB54を選択し、対象局の周波数とPN9初期値を設定して使用します。
+音声にはDVStickなどのAMBEドングルが必須です。未接続時も制御情報・メッセージの受信とIQ録音は利用できます。
+詳細は[T102/B54のガイド](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md)を参照してください。
 
 ### 航空通信を観測したい
 
