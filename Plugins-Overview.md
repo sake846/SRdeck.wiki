@@ -11,7 +11,7 @@
 | `ais` | AIS | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
 | `analog` | アナログ復調 | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
 | `arib-t98` | ARIB STD-T98 | デジタル簡易無線、4FSK／π/4 QPSK | 制御情報、FEC、秘話解析、IQ録音、4FSK音声（AMBEドングル必須） | [T98](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md) |
-| `arib-t102` | ARIB STD-T102/B54 | 狭帯域業務無線・放送連絡、4FSK | 制御情報、呼出・GPS・状態・テキスト、IQ録音、音声（AMBEドングル必須） | [T102/B54](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
+| `arib-t102` | ARIB STD-T102/B54・NXDN | 狭帯域業務無線・放送連絡・NXDN 6.25 kHz通常通信、4FSK | 制御情報、呼出・GPS・状態・テキスト、NXDNのRAN・発着信ID、IQ録音、音声（AMBE接続必須） | [T102/B54・NXDN](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
 | `cw` | CW Skimmer | 10／20／50 kHz帯域のCW | モールス復号、Callsign、SNR、注釈 | [CW Skimmer](Plugins-Cw) |
 | `maritime-vhf` | 国際VHF | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
 | `hffax` | HF-FAX | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
@@ -35,6 +35,9 @@ PSKの音声は未対応です。[T98のガイド](https://github.com/sake846/SR
 ### 狭帯域業務無線・放送連絡を受信したい
 
 ARIB STD-T102/B54はT102第1編・第2編とB54を選択し、対象局の周波数とPN9初期値を設定して使用します。
+タクシー無線、業務無線、アマチュア無線（NXDN）、放送連絡（B54）の用途別に受信設定を保存・復元できます。
+NXDNは方式「NXDN 6.25 kHz（通常通信）」でRAN・発着信ID・通話/終話とAMBE+2音声を復号します。
+12.5 kHz・トランキング追従・暗号音声は未対応です。
 音声にはDVStickなどのAMBEドングルが必須です。未接続時も制御情報・メッセージの受信とIQ録音は利用できます。
 詳細は[T102/B54のガイド](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md)を参照してください。
 
