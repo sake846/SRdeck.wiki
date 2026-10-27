@@ -4,21 +4,25 @@
 
 ## 一覧
 
+選択欄の表示名は `用途（規格・方式）` にそろえます。長い規格名は選択欄に収まるよう略記します。「受信解析」「解析・試験」などの開発状態は名称に含めず、対応範囲は個別ガイドで説明します。
+
+T61は用途で区別し、`arib-t61` は「消防無線（ARIB STD-T61）」、`seibu-railway` は「私鉄列車無線（ARIB STD-T61）」と表示します。既存のプラグインIDと保存先は維持します。
+
 | ID | 表示名 | 主な信号 | 主な結果 | 個別ガイド |
 |---|---|---|---|---|
-| `acars` | ACARS | VHF ACARS、AM-MSK、2400 bit/s | 機体、ラベル、本文、位置、履歴 | [ACARS](Plugins-Acars) |
-| `adsb` | ADS-B | 1090 MHz Mode S DF17／DF18 | ICAO、Callsign、高度、速度、CPR位置 | [ADS-B](Plugins-AdsB) |
-| `ais` | AIS | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
-| `analog` | アナログ復調 | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
-| `arib-t98` | ARIB STD-T98 | デジタル簡易無線、4FSK／π/4 QPSK | 制御情報、FEC、秘話解析、IQ録音、4FSK音声（AMBEドングル必須） | [T98](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md) |
-| `arib-t102` | ARIB STD-T102/B54・NXDN | 狭帯域業務無線・放送連絡・NXDN 6.25 kHz通常通信、4FSK | 制御情報、呼出・GPS・状態・テキスト、NXDNのRAN・発着信ID、IQ録音、音声（AMBE接続必須） | [T102/B54・NXDN](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
-| `cw` | CW Skimmer | 10／20／50 kHz帯域のCW | モールス復号、Callsign、SNR、注釈 | [CW Skimmer](Plugins-Cw) |
-| `maritime-vhf` | 国際VHF | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
-| `hffax` | HF-FAX | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
-| `ft8` | FT8 | FT8、FT4、JT65A | Callsign、Locator、SNR、メッセージ | [FT8／FT4／JT65A](Plugins-Ft8) |
-| `hfdl` | HFDL | HF Data Link、BPSK／QPSK／8PSK | SPDU／LPDU、Flight ID、位置、Payload | [HFDL](Plugins-Hfdl) |
-| `vdl` | VDL Mode 2 | 136.725～136.975 MHz、D8PSK | AVLC、ACARS上位層、Callsign、位置 | [VDL Mode 2](Plugins-Vdl) |
-| `wisun` | Wi-SUN | 920 MHz帯IEEE 802.15.4g SUN FSK | MACフレーム、PAN、ノード、通信履歴 | [Wi-SUN](Plugins-WiSun) |
+| `acars` | 航空データ通信（ACARS） | VHF ACARS、AM-MSK、2400 bit/s | 機体、ラベル、本文、位置、履歴 | [ACARS](Plugins-Acars) |
+| `adsb` | 航空機監視（ADS-B） | 1090 MHz Mode S DF17／DF18 | ICAO、Callsign、高度、速度、CPR位置 | [ADS-B](Plugins-AdsB) |
+| `ais` | 船舶監視（AIS） | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
+| `analog` | アナログ音声（AM/FM/SSB） | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
+| `arib-t98` | 簡易無線（ARIB STD-T98） | デジタル簡易無線、4FSK／π/4 QPSK | 制御情報、FEC、秘話解析、IQ録音、4FSK音声（AMBEドングル必須） | [T98](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md) |
+| `arib-t102` | 業務無線（T102/B54/NXDN） | 狭帯域業務無線・放送連絡・NXDN 6.25 kHz通常通信、4FSK | 制御情報、呼出・GPS・状態・テキスト、NXDNのRAN・発着信ID、IQ録音、音声（AMBE接続必須） | [T102/B54・NXDN](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
+| `cw` | モールス通信（CW Skimmer） | 10／20／50 kHz帯域のCW | モールス復号、Callsign、SNR、注釈 | [CW Skimmer](Plugins-Cw) |
+| `maritime-vhf` | 国際海上無線（VHF/DSC） | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
+| `hffax` | 気象ファクシミリ（HF-FAX） | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
+| `ft8` | 弱信号通信（FT8/FT4/JT65） | FT8、FT4、JT65A | Callsign、Locator、SNR、メッセージ | [FT8／FT4／JT65A](Plugins-Ft8) |
+| `hfdl` | 航空データ通信（HFDL） | HF Data Link、BPSK／QPSK／8PSK | SPDU／LPDU、Flight ID、位置、Payload | [HFDL](Plugins-Hfdl) |
+| `vdl` | 航空データ通信（VDL Mode 2） | 136.725～136.975 MHz、D8PSK | AVLC、ACARS上位層、Callsign、位置 | [VDL Mode 2](Plugins-Vdl) |
+| `wisun` | IoT通信（Wi-SUN） | 920 MHz帯IEEE 802.15.4g SUN FSK | MACフレーム、PAN、ノード、通信履歴 | [Wi-SUN](Plugins-WiSun) |
 
 ## 目的から選ぶ
 
