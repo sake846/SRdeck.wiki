@@ -8,6 +8,11 @@
 
 T61は用途で区別し、`arib-t61` は「消防無線（ARIB STD-T61）」、`private-railway` は「私鉄列車無線（ARIB STD-T61）」と表示します。私鉄向けのプラグインプロジェクト名は `SRdeckPlugin.PrivateRailway` です。
 
+開発用ローカルビルドには `taxi`「タクシー無線（ARIB STD-T61）」もあります。
+物理フレームの記録とメーカー別の手動AMBE+2配置に対応します。メーカーの自動判定・独自配車データ復号はなく、
+メーカー別音声配置は未確定、実波未検証です。公開実行パッケージには含みません。
+詳細は正本モノレポの `SRdeckPlugin.Taxi/README.ja.md` を参照してください。
+
 | ID | 表示名 | 主な信号 | 主な結果 | 個別ガイド |
 |---|---|---|---|---|
 | `acars` | 航空データ通信（ACARS） | VHF ACARS、AM-MSK、2400 bit/s | 機体、ラベル、本文、位置、履歴 | [ACARS](Plugins-Acars) |
