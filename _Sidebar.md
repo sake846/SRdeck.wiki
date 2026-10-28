@@ -26,6 +26,7 @@
 - [アナログ復調](Plugins-Analog)
 - [APRS](Plugins-Aprs)
 - [CW Skimmer](Plugins-Cw)
+- [未知信号の解析](Plugins-Signal-Workbench)
 - [国際VHF](Plugins-Maritime-VHF)
 - [HF-FAX](Plugins-HfFax)
 - [FT8／FT4／JT65A](Plugins-Ft8)
