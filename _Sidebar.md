@@ -24,6 +24,7 @@
 - [ADS-B](Plugins-AdsB)
 - [AIS](Plugins-Ais)
 - [アナログ復調](Plugins-Analog)
+- [APRS](Plugins-Aprs)
 - [CW Skimmer](Plugins-Cw)
 - [国際VHF](Plugins-Maritime-VHF)
 - [HF-FAX](Plugins-HfFax)
