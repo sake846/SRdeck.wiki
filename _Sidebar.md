@@ -27,6 +27,7 @@
 - [APRS](Plugins-Aprs)
 - [CW Skimmer](Plugins-Cw)
 - [未知信号の解析](Plugins-Signal-Workbench)
+- [活動ヒートマップ](Plugins-Activity-Heatmap)
 - [国際VHF](Plugins-Maritime-VHF)
 - [HF-FAX](Plugins-HfFax)
 - [SSTV](Plugins-Sstv)
