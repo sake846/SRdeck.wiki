@@ -29,6 +29,7 @@
 - [未知信号の解析](Plugins-Signal-Workbench)
 - [国際VHF](Plugins-Maritime-VHF)
 - [HF-FAX](Plugins-HfFax)
+- [SSTV](Plugins-Sstv)
 - [FT8／FT4／JT65A](Plugins-Ft8)
 - [HFDL](Plugins-Hfdl)
 - [VDL Mode 2](Plugins-Vdl)

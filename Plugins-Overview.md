@@ -19,6 +19,7 @@
 | `signal-workbench` | 未知信号の解析ワークベンチ | 選択した6～200 kHz帯域 | 未同期IQ、周波数偏移分布、FSK解析、シンボルレート候補 | [信号解析](Plugins-Signal-Workbench) |
 | `maritime-vhf` | 国際海上無線（VHF/DSC） | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
 | `hffax` | 気象ファクシミリ（HF-FAX） | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
+| `sstv` | SSTV受信 | USB／FM、Martin・Scottie・Robot 36・PD120 | カラー画像、VIS自動判別、PNG | [SSTV](Plugins-Sstv) |
 | `ft8` | アマチュア無線（FT8/FT4/JT65） | FT8、FT4、JT65A | Callsign、Locator、SNR、メッセージ | [FT8／FT4／JT65A](Plugins-Ft8) |
 | `hfdl` | 航空データ通信（HFDL） | HF Data Link、BPSK／QPSK／8PSK | SPDU／LPDU、Flight ID、位置、Payload | [HFDL](Plugins-Hfdl) |
 | `vdl` | 航空データ通信（VDL Mode 2） | 136.725～136.975 MHz、D8PSK | AVLC、ACARS上位層、Callsign、位置 | [VDL Mode 2](Plugins-Vdl) |
