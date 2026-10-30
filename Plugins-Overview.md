@@ -17,7 +17,7 @@
 | `arib-t102` | 業務無線（T102/B54/NXDN） | 狭帯域業務無線・放送連絡・NXDN 6.25 kHz通常通信、4FSK | 制御情報、呼出・GPS・状態・テキスト、NXDNのRAN・発着信ID、IQ録音、音声（AMBE接続必須） | [T102/B54・NXDN](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
 | `cw` | アマチュア無線（モールス通信） | 10／20／50 kHz帯域のCW | モールス復号、Callsign、SNR、注釈 | [CW Skimmer](Plugins-Cw) |
 | `signal-workbench` | 未知信号の解析ワークベンチ | 選択した6～200 kHz帯域 | 未同期IQ、周波数偏移分布、FSK解析、シンボルレート候補 | [信号解析](Plugins-Signal-Workbench) |
-| `activity-heatmap` | 周波数ごとの活動ヒートマップ | 現在の受信帯域全体 | 周波数・時刻ごとの活動率、直近120秒 | [活動ヒートマップ](Plugins-Activity-Heatmap) |
+| `activity-heatmap` | 周波数ごとの活動ヒートマップ | 現在の受信帯域全体 | dBmで活動判定、1・6・24時間の推移 | [活動ヒートマップ](Plugins-Activity-Heatmap) |
 | `maritime-vhf` | 国際海上無線（VHF/DSC） | VHF音声NFM、CH 70 DSC | 音声、DSC履歴、作業CH自動追尾 | [国際VHF](Plugins-Maritime-VHF) |
 | `hffax` | 気象ファクシミリ（HF-FAX） | HF気象無線模写、F3C | グレースケール画像、PNG、同期診断 | [HF-FAX](Plugins-HfFax) |
 | `sstv` | SSTV受信 | USB／FM、Martin・Scottie・Robot 36・PD120 | カラー画像、VIS自動判別、PNG | [SSTV](Plugins-Sstv) |
