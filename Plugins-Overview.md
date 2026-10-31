@@ -11,7 +11,7 @@
 | `acars` | 航空データ通信（ACARS） | VHF ACARS、AM-MSK、2400 bit/s | 機体、ラベル、本文、位置、履歴 | [ACARS](Plugins-Acars) |
 | `adsb` | 航空機監視（ADS-B） | 1090 MHz Mode S DF17／DF18 | ICAO、Callsign、高度、速度、CPR位置 | [ADS-B](Plugins-AdsB) |
 | `ais` | 船舶監視（AIS） | 161.975／162.025 MHz、GMSK | MMSI、船名、位置、速度、航跡 | [AIS](Plugins-Ais) |
-| `aprs` | アマチュア無線（APRS） | NFM／Bell 202 AFSK 1200／AX.25 | 局名、位置、メッセージ、地図、履歴 | [APRS](Plugins-Aprs) |
+| `aprs` | アマチュア無線（APRS） | AFSK 1200・GMSK 9600（G3RUH）／AX.25 | 局名、位置、メッセージ、地図、履歴 | [APRS](Plugins-Aprs) |
 | `analog` | アナログ音声（AM/FM/SSB） | AM、FM、USB／LSB | 48 kHz PCM音声、信号診断 | [アナログ復調](Plugins-Analog) |
 | `arib-t98` | 簡易無線（ARIB STD-T98） | デジタル簡易無線、4FSK／π/4 QPSK | 制御情報、FEC、秘話解析、IQ録音、4FSK音声（AMBEドングル必須） | [T98](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT98/README.ja.md) |
 | `arib-t102` | 業務無線（T102/B54/NXDN） | 狭帯域業務無線・放送連絡・NXDN 6.25 kHz通常通信、4FSK | 制御情報、呼出・GPS・状態・テキスト、NXDNのRAN・発着信ID、IQ録音、音声（AMBE接続必須） | [T102/B54・NXDN](https://github.com/sake846/SRdeckPlugins/blob/main/SRdeckPlugin.AribT102/README.ja.md) |
