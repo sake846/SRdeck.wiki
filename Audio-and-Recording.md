@@ -64,7 +64,7 @@ Bluetooth機器の切断や既定出力の変更後は、受信を停止して�
 |---|---:|---|
 | ACARS | 直前3秒 | IQ WAV + 診断JSON |
 | ADS-B | 直前3秒 | IQ WAV + 診断JSON |
-| アナログ復調 | 直前3秒 | IQ WAV + 診断JSON |
+| アナログ復調 | 直前3秒 + 10分ごと（WFMは1分ごと）の連続録音ファイル | IQ WAV + 診断JSON / `.gain` |
 | CW Skimmer | 直前10秒 | チャネルIQ WAV + 診断JSON |
 | FT8 | 直前20秒 | IQ WAV + 診断JSON |
 | HFDL | 直前20秒 | IQ WAV + 診断JSON |
